@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "adaptorch": {
+      "sha": "156d7b80010314b88b2c066a084ee692b18e30a3",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "adaptorch",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "adaptorch",
+            "description": "Use when the user explicitly requests an AdaptOrch run, its status, artifacts, cancellation, plan, or usage through the…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
